@@ -44,7 +44,7 @@ const Skills = () => {
               <div 
                 key={index} 
                 data-aos="fade-up" 
-                data-aos-duration={1000 + (index * 200)}
+                data-aos-duration={500 + (index * 100)}
               >
                 <h3 className="text-xl md:text-2xl font-semibold text-clr_base mb-4">
                   {item.category}

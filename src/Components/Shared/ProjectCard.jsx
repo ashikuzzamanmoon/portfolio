@@ -19,7 +19,7 @@ const ProjectCard = ({
           : "xl:mb-[60px] lg:mb-[50px] mb-[30px]"
       }`}
       data-aos="fade-up"
-      data-aos-duration="1000"
+      data-aos-duration="500"
     >
       <div
         onClick={() => openLightbox(index)}

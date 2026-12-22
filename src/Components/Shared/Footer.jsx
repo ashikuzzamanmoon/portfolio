@@ -48,7 +48,7 @@ const Footer = () => {
           <div
             className="text-[10.5vw] uppercase font-medium leading-none w-full xl:mb-[60px] sm:mb-10 mb-5 border border-clr_cusborder rounded-lg text-center p-[10px] text-white"
             data-aos="fade-up"
-            data-aos-duration="1000"
+            data-aos-duration="500"
           >
             Get In Touch
           </div>

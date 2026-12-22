@@ -70,7 +70,7 @@ const BlogDetailsPage = ({ params }) => {
           <div className="grid lg:grid-cols-[66.66%_auto] gap-6">
             <div>
               <div>
-                <div data-aos="fade-up" data-aos-duration="1000">
+                <div data-aos="fade-up" data-aos-duration="500">
                   <div className="overflow-hidden block w-full rounded-lg">
                     <Image
                       src={details.mainImage}
@@ -85,7 +85,7 @@ const BlogDetailsPage = ({ params }) => {
                     <div
                       className="lg:mb-[30px] mb-5 "
                       data-aos="fade-up"
-                      data-aos-duration="1400"
+                      data-aos-duration="700"
                     >
                       <span className="text-lg font-medium text-white border-b border-b-clr_cusborder xl:pb-[30px] pb-5 xl:mb-7 mb-[19px] block">
                         By: {details.author} / {details.category} / Posted on {blog.date} /
@@ -132,7 +132,7 @@ const BlogDetailsPage = ({ params }) => {
                     <div
                       className="lg:mb-[30px] mb-5"
                       data-aos="fade-up"
-                      data-aos-duration="1600"
+                      data-aos-duration="800"
                     >
                       <ul>
                         {details.bulletPoints.map((point, index) => (

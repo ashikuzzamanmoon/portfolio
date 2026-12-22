@@ -71,7 +71,7 @@ const PortfolioTab = () => {
           <div
             className="border border-clr_cusborder p-[10px] rounded-lg max-w-fit mx-auto md:mb-[60px] mb-10"
             data-aos="fade-down"
-            data-aos-duration="2000"
+            data-aos-duration="1000"
           >
             <ul className="flex items-center md:flex-nowrap flex-wrap md:justify-normal justify-center md:gap-0 gap-[5px]">
               {categoryList.map(({ id, categoryName, value }, index) => (

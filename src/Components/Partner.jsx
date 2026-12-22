@@ -37,7 +37,7 @@ const Partner = () => {
         <h4
           className="text-center mx-auto mb-[60px] text-white text-2xl font-semibold leading-[130%]"
           data-aos="fade-down"
-          data-aos-duration="1000"
+          data-aos-duration="500"
         >
           More than 100+ companies trusted us worldwide
         </h4>

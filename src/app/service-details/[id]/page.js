@@ -80,7 +80,7 @@ const ServiceDetailsPage = ({ params }) => {
                 <div
                   className="xl:mb-[60px] mb-10 "
                   data-aos="fade-up"
-                  data-aos-duration="1400"
+                  data-aos-duration="700"
                 >
                   <h3 className="block xl:text-4xl text-2xl xl:mb-[30px] font-semibold mb-5 text-white">
                     {details.aboutTitle}
@@ -95,7 +95,7 @@ const ServiceDetailsPage = ({ params }) => {
                 <div
                   className="xl:mb-[60px] mb-10"
                   data-aos="fade-up"
-                  data-aos-duration="1400"
+                  data-aos-duration="700"
                 >
                   <h3 className="xl:text-4xl text-2xl font-semibold xl:mb-[30px] mb-5 text-white block">
                     {details.specializationTitle}

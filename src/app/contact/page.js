@@ -13,7 +13,7 @@ const Contact = () => {
       <section className="contact__section">
         <div className="container">
           <div className="grid lg:grid-cols-[66.66%_auto] grid-cols-1 gap-6">
-            <div data-aos="fade-up" data-aos-duration="1000">
+            <div data-aos="fade-up" data-aos-duration="500">
               <div>
                 <Form isColTwo={false} />
               </div>
@@ -21,7 +21,7 @@ const Contact = () => {
             <div
               className="col-lg-4"
               data-aos="fade-up"
-              data-aos-duration="1500"
+              data-aos-duration="750"
             >
               <div className="bg-common_bg py-[30px] px-4 sm:px-5 xl:px-[30px] xl:py-[60px]">
                 <h4 className="lg:mb-[30px] mb-5xl xl:text-2xl text-xl font-semibold text-white capitalize ">

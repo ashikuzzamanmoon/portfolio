@@ -42,12 +42,12 @@ const About = () => {
               className="mb-[30px] animate-spin mx-auto w-auto h-auto"
               alt="star"
               data-aos="fade-up"
-              data-aos-duration="1000"
+              data-aos-duration="500"
             />
             <p
               className="lg:text-[42px] md:text-[28px] sm:text-xl text-base font-medium text-clr_white lg:leading-[66px]"
               data-aos="fade-up"
-              data-aos-duration="1500"
+              data-aos-duration="750"
             >
               I'm Ashikuzzaman Moon, a Full-Stack Web Developer with expertise in
               MERN, Next.js, and TypeScript, dedicated to solving complex

@@ -7,7 +7,7 @@ const Service = ({ heading, subHeading, para, id }) => {
     <div
       className="lg:pb-10 pb-[30px] lg:pt-10 pt-[30px] flex justify-between items-center sm:gap-[14px] gap-5 sm:flex-nowrap flex-wrap border-b duration-500 border-b-[rgb(38_37_37)] first:border-t first:border-t-[rgb(38_37_37)] hover:border-b-clr_base hover:first:border-t-clr_base group"
       data-aos="fade-up"
-      data-aos-duration="1000"
+      data-aos-duration="500"
     >
       <div className="w-[1062px] flex items-center justify-between md:flex-nowrap flex-wrap md:gap-[14px] gap-2 ">
         <div className="flex lg:gap-[60px] gap-[16px]">

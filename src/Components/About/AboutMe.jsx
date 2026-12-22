@@ -77,7 +77,7 @@ const AboutMe = ({ isTabActive }) => {
       <div className="bg-common_bg bg-center bg-no-repeat bg-cover rounded-[10px] overflow-hidden sm:p-[60px] py-[30px] px-[10px]">
         <div className="grid lg:grid-cols-[41%_auto] gap-6 lg:items-start align-items-center">
           <div>
-            <div className="w-full" data-aos="zoom-in" data-aos-duration="500">
+            <div className="w-full" data-aos="zoom-in" data-aos-duration="250">
               <Image
                 src="/img/about/personal-infothumb.png"
                 alt="Personal info thumbnail"
@@ -92,14 +92,14 @@ const AboutMe = ({ isTabActive }) => {
               <h2
                 className="text-[42px] font-semibold text-clr_white mb-5"
                 data-aos="fade-up"
-                data-aos-duration="500"
+                data-aos-duration="250"
               >
                 Personal Info
               </h2>
               <p
                 className="text-lg text-clr_pra mb-0"
                 data-aos="fade-up"
-                data-aos-duration="500"
+                data-aos-duration="250"
               >
                 As a Full-Stack Developer, I build dynamic web applications
                 using the MERN stack, Next.js, and TypeScript. I focus on

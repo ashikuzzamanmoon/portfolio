@@ -8,7 +8,7 @@ const BlogCard = ({ id, heading, para, image, date }) => {
     <div
       className="xl:mb-[50px] mb-[30px] group "
       data-aos="fade-up"
-      data-aos-duration="1000"
+      data-aos-duration="500"
     >
       <Link href={`/blog-details/${id}`} className="overflow-hidden block">
         <Image

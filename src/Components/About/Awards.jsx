@@ -36,7 +36,7 @@ const Awards = () => {
       <div className="container">
         <div
           data-aos="fade-up"
-          data-aos-duration="2000"
+          data-aos-duration="1000"
         >
           <table className="w-full">
             <tbody>

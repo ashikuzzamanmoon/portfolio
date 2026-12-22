@@ -90,7 +90,7 @@ const PortfolioDetailsPage = ({ params }) => {
           <div
             className="lg:mb-[60px] mb-[50px] w-full relative"
             data-aos="fade-up"
-            data-aos-duration="1000"
+            data-aos-duration="500"
           >
             <Image
               src={project.image}
@@ -170,7 +170,7 @@ const PortfolioDetailsPage = ({ params }) => {
             <div
               className="xl:mb-[60px] mb-10"
               data-aos="fade-up"
-              data-aos-duration="1400"
+              data-aos-duration="700"
             >
               <p className="xl:mb-7 mb-[15px] text-clr_pra text-lg leading-relaxed">
                 {project.description}
@@ -181,7 +181,7 @@ const PortfolioDetailsPage = ({ params }) => {
             <div
               className="xl:mb-[60px] mb-10"
               data-aos="fade-up"
-              data-aos-duration="1400"
+              data-aos-duration="700"
             >
               <h3 className="xl:text-[32px] xl:mb-[30px] mb-5 text-[26px] text-white capitalize font-semibold">
                 Objective
@@ -195,7 +195,7 @@ const PortfolioDetailsPage = ({ params }) => {
             <div
               className="xl:mb-[60px] mb-10"
               data-aos="fade-up"
-              data-aos-duration="1500"
+              data-aos-duration="750"
             >
               <h3 className="xl:text-[32px] xl:mb-[30px] mb-5 text-[26px] text-white capitalize font-semibold">
                 Technologies Used
@@ -216,7 +216,7 @@ const PortfolioDetailsPage = ({ params }) => {
             <div
               className="xl:mb-[60px] mb-10"
               data-aos="fade-up"
-              data-aos-duration="1600"
+              data-aos-duration="800"
             >
               <h3 className="xl:text-[32px] xl:mb-[30px] mb-5 text-[26px] text-white capitalize font-semibold">
                 Key Features
@@ -238,7 +238,7 @@ const PortfolioDetailsPage = ({ params }) => {
             <div
               className="xl:mb-[60px] mb-10"
               data-aos="fade-up"
-              data-aos-duration="1700"
+              data-aos-duration="850"
             >
               <h3 className="xl:text-[32px] xl:mb-[30px] mb-5 text-[26px] text-white capitalize font-semibold">
                 Challenge & Solution
@@ -257,7 +257,7 @@ const PortfolioDetailsPage = ({ params }) => {
             <div
               className="flex items-center xl:gap-[30px] sm:gap-5 gap-[14px] flex-wrap sm:flex-nowrap"
               data-aos="fade-up"
-              data-aos-duration="2000"
+              data-aos-duration="1000"
             >
               {project.detailsImages.map((img, index) => (
                 <div className="w-full" key={index}>
@@ -276,7 +276,7 @@ const PortfolioDetailsPage = ({ params }) => {
             <div
               className="flex flex-wrap gap-4 mt-10"
               data-aos="fade-up"
-              data-aos-duration="1600"
+              data-aos-duration="800"
             >
               {project.clientRepo !== "#" && (
                 <Link

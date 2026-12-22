@@ -6,7 +6,7 @@ const TitleSecond = ({ mainTitle, sortTitle }) => {
       <span
         className="text-2xl font-caveat text-clr_base relative flex  items-center sm:gap-6 gap-[14px] mx-auto mb-[30px]"
         data-aos="fade-down"
-        data-aos-duration="1000"
+        data-aos-duration="500"
       >
         <span className="sm:w-20 w-[50px] h-[1px] bg-clr_base"></span>
         {sortTitle}
@@ -14,7 +14,7 @@ const TitleSecond = ({ mainTitle, sortTitle }) => {
       <h2
         className="font-medium lg:text-6xl md:text-5xl sm:text-4xl text-[29px] text-white max-w-[620px]"
         data-aos="fade-down"
-        data-aos-duration="1600"
+        data-aos-duration="800"
       >
         {mainTitle}
       </h2>
