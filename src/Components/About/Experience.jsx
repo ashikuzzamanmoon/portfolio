@@ -17,7 +17,7 @@ const Experience = ({ isTabActive }) => {
         }
         info={[
           {
-            date: "Sept 2024 - Present",
+            date: "Sept 2024 - Apr 2026",
             position: "Frontend Developer (Full-time)",
             instition: "eBitans Limited, Dhaka",
           },

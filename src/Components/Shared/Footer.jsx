@@ -60,10 +60,10 @@ const Footer = () => {
                   based in Bangladesh.
                 </p>
                 <Link
-                  href={"mailto:ashikuzzamanmoon31@gmail.com"} 
+                  href={"mailto:postbox6710@gmail.com"} 
                   className="text-white lg:text-4xl sm:text-[28px] text-lg underline"
                 >
-                  ashikuzzamanmoon31@gmail.com
+                  postbox6710@gmail.com
                 </Link>
               </div>
             </div>

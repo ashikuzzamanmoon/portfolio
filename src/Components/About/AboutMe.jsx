@@ -14,8 +14,8 @@ const contactInfo = [
   {
     id: 1,
     system: "Email",
-    contact: "smofficial0528@gmail.com",
-    link: "mailto:ashikuzzamanmoon31@gmail.com",
+    contact: "postbox6710@gmail.com",
+    link: "mailto:postbox6710@gmail.com",
   },
   {
     id: 2,

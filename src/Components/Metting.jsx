@@ -31,13 +31,13 @@ const Metting = () => {
                     <span className="text-clr_pra md:text-lg text-base block">
                       Email
                     </span>
-                    <CopyButton text="ashikuzzamanmoon31@gmail.com" label="Copy" />
+                    <CopyButton text="postbox6710@gmail.com" label="Copy" />
                   </div>
                   <Link
-                    href={"mailto:ashikuzzamanmoon31@gmail.com"}
+                    href={"mailto:postbox6710@gmail.com"}
                     className="text-white md:text-xl text-base font-medium hover:text-clr_base transition-colors break-all"
                   >
-                    ashikuzzamanmoon31@gmail.com
+                    postbox6710@gmail.com
                   </Link>
                 </span>
               </div>

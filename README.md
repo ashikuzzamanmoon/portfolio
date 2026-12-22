@@ -41,4 +41,4 @@ Feel free to reach out to me for any collaborations, opportunities, or just a ch
 
 - GitHub: @ashikuzzamanmoon
 - LinkedIn: in/ashikuzzaman-moon
-- Email: ashikuzzamanmoon31@gmail.com
+- Email: postbox6710@gmail.com

@@ -33,13 +33,13 @@ const Contact = () => {
                     <span className="block text-clr_pra capitalize">
                       Email
                     </span>
-                    <CopyButton text="ashikuzzamanmoon31@gmail.com" label="Copy" />
+                    <CopyButton text="postbox6710@gmail.com" label="Copy" />
                   </div>
                   <Link
-                    href={"mailto:ashikuzzamanmoon31@gmail.com"}
+                    href={"mailto:postbox6710@gmail.com"}
                     className="text-white xl:text-xl text-base block hover:text-clr_base transition-colors break-all"
                   >
-                    ashikuzzamanmoon31@gmail.com
+                    postbox6710@gmail.com
                   </Link>
                 </div>
                 <div className="lg:mb-5 mb-4 rounded-[10px] bg-[rgb(29_29_29)] xl:p-[30px] p-4">

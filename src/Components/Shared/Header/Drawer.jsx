@@ -43,7 +43,7 @@ const Drawer = ({ isSidebarActive, setIsSidebarActive }) => {
           <div>
             <div>
               <span className="block mb-2 uppercase text-clr_pra font-bold text-sm"> email </span>
-              <Link href={"mailto:ashikuzzamanmoon31@gmail.com"} className="textp text-white font-medium leading-[120%]"> ashikuzzamanmoon31@gmail.com </Link>
+              <Link href={"mailto:postbox6710@gmail.com"} className="textp text-white font-medium leading-[120%]"> postbox6710@gmail.com </Link>
             </div>
           </div>
           <div>
