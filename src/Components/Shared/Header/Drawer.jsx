@@ -54,7 +54,7 @@ const Drawer = ({ isSidebarActive, setIsSidebarActive }) => {
           </div>
         </div>
         <div className="lg:mb-20 mb-14 relative">
-          <ul className="flex gap-[14px]">
+          <ul className="flex flex-wrap gap-[14px]">
             {socialIcons.map(({ icon, id, link }) => (
               <li key={id}>
                 <Link

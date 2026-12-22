@@ -7,7 +7,7 @@ import { ArrowUpShort, ArrowRight } from "react-bootstrap-icons";
 const socalList = [
   {
     id: 1,
-    platfrom: "Github",
+    platfrom: "GitHub",
     link: "https://github.com/ashikuzzamanmoon",
     icon: <ArrowRight />,
   },
@@ -20,13 +20,31 @@ const socalList = [
   {
     id: 3,
     platfrom: "Facebook",
-    link: "https://www.facebook.com/ashikuzzaman.moon1",
+    link: "https://www.facebook.com/ashikmoon.official",
     icon: <ArrowRight />,
   },
   {
     id: 4,
-    platfrom: "Twitter",
+    platfrom: "Instagram",
+    link: "https://www.instagram.com/ashikmoon.official",
+    icon: <ArrowRight />,
+  },
+  {
+    id: 5,
+    platfrom: "Threads",
+    link: "https://www.threads.net/@ashikmoon.official",
+    icon: <ArrowRight />,
+  },
+  {
+    id: 6,
+    platfrom: "X",
     link: "https://x.com/ashikmoon01",
+    icon: <ArrowRight />,
+  },
+  {
+    id: 7,
+    platfrom: "Pinterest",
+    link: "https://www.pinterest.com/ashikmoon_official",
     icon: <ArrowRight />,
   },
 ];

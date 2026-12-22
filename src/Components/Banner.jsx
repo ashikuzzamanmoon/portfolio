@@ -4,12 +4,14 @@ import Link from "next/link";
 import Image from "next/image";
 import {
   Facebook,
-  Twitter,
+  TwitterX,
   Linkedin,
-  Globe,
   PlayFill,
   ArrowUpRight,
   Github,
+  Instagram,
+  Threads,
+  Pinterest,
   BriefcaseFill,
 } from "react-bootstrap-icons";
 import VideoPlay from "./Shared/VideoPlay";
@@ -27,18 +29,28 @@ const socalIcon = [
   },
   {
     id: 3,
-    link: "https://www.facebook.com/ashikuzzaman.moon1",
+    link: "https://www.facebook.com/ashikmoon.official",
     icon: <Facebook />,
   },
   {
     id: 4,
-    link: "https://moon-bd.vercel.app",
-    icon: <Globe />,
+    link: "https://www.instagram.com/ashikmoon.official",
+    icon: <Instagram />,
   },
   {
     id: 5,
+    link: "https://www.threads.net/@ashikmoon.official",
+    icon: <Threads />,
+  },
+  {
+    id: 6,
     link: "https://x.com/ashikmoon01",
-    icon: <Twitter />,
+    icon: <TwitterX />,
+  },
+  {
+    id: 7,
+    link: "https://www.pinterest.com/ashikmoon_official",
+    icon: <Pinterest />,
   },
 ];
 const Banner = () => {

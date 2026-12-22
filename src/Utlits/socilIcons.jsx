@@ -1,4 +1,12 @@
-import { Facebook, Twitter, Linkedin, Github } from "react-bootstrap-icons";
+import {
+  Facebook,
+  TwitterX,
+  Linkedin,
+  Github,
+  Instagram,
+  Threads,
+  Pinterest,
+} from "react-bootstrap-icons";
 
 export const socialIcons = [
   {
@@ -13,12 +21,27 @@ export const socialIcons = [
   },
   {
     id: 3,
-    link: "https://www.facebook.com/ashikuzzaman.moon1",
+    link: "https://www.facebook.com/ashikmoon.official",
     icon: <Facebook />,
   },
   {
     id: 4,
+    link: "https://www.instagram.com/ashikmoon.official",
+    icon: <Instagram />,
+  },
+  {
+    id: 5,
+    link: "https://www.threads.net/@ashikmoon.official",
+    icon: <Threads />,
+  },
+  {
+    id: 6,
     link: "https://x.com/ashikmoon01",
-    icon: <Twitter />,
+    icon: <TwitterX />,
+  },
+  {
+    id: 7,
+    link: "https://www.pinterest.com/ashikmoon_official",
+    icon: <Pinterest />,
   },
 ];

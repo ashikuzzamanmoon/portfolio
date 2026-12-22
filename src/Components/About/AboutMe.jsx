@@ -1,10 +1,11 @@
 import React from "react";
 import {
   Facebook,
-  Twitter,
+  TwitterX,
   Linkedin,
-  Globe,
   Instagram,
+  Threads,
+  Pinterest,
   Github,
 } from "react-bootstrap-icons";
 import Link from "next/link";
@@ -34,33 +35,38 @@ const contactInfo = [
     socalContact: [
       {
         id: 1,
-        link: "https://github.com/ashikuzzaman-moon",
+        link: "https://github.com/ashikuzzamanmoon",
         icon: <Github />,
       },
       {
         id: 2,
-        link: "https://www.linkedin.com/in/ashikuzzaman-moon/",
+        link: "https://www.linkedin.com/in/ashikuzzaman-moon",
         icon: <Linkedin />,
       },
       {
         id: 3,
-        link: "https://moon-bd.vercel.app",
-        icon: <Globe />,
-      },
-      {
-        id: 4,
-        link: "https://www.facebook.com/ashikuzzaman.moon1/",
+        link: "https://www.facebook.com/ashikmoon.official",
         icon: <Facebook />,
       },
       {
+        id: 4,
+        link: "https://www.instagram.com/ashikmoon.official",
+        icon: <Instagram />,
+      },
+      {
         id: 5,
-        link: "https://x.com/ashikmoon01",
-        icon: <Twitter />,
+        link: "https://www.threads.net/@ashikmoon.official",
+        icon: <Threads />,
       },
       {
         id: 6,
-        link: "https://www.instagram.com/ashikuzzaman.moon1/",
-        icon: <Instagram />,
+        link: "https://x.com/ashikmoon01",
+        icon: <TwitterX />,
+      },
+      {
+        id: 7,
+        link: "https://www.pinterest.com/ashikmoon_official",
+        icon: <Pinterest />,
       },
     ],
   },
@@ -134,7 +140,7 @@ const AboutMe = ({ isTabActive }) => {
                                 ))}
 
                               {socalContact && (
-                                <ul className="flex items-center xl:gap-4 gap-2 ">
+                                <ul className="flex flex-wrap items-center xl:gap-4 gap-2 ">
                                   {socalContact.map((info) => (
                                     <li key={info.id}>
                                       <Link

@@ -81,8 +81,11 @@ const jsonLd = {
   sameAs: [
     "https://github.com/ashikuzzamanmoon",
     "https://www.linkedin.com/in/ashikuzzaman-moon",
-    "https://www.facebook.com/ashikuzzaman.moon1",
+    "https://www.facebook.com/ashikmoon.official",
+    "https://www.instagram.com/ashikmoon.official",
+    "https://www.threads.net/@ashikmoon.official",
     "https://x.com/ashikmoon01",
+    "https://www.pinterest.com/ashikmoon_official",
   ],
   knowsAbout: [
     "JavaScript",
