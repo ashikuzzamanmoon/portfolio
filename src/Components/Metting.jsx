@@ -3,7 +3,6 @@ import Link from "next/link";
 import Image from "next/image";
 import { Envelope, GeoAlt } from "react-bootstrap-icons";
 import TitleSecond from "./Shared/TitleSecond";
-import CopyButton from "./Shared/CopyButton";
 
 const Metting = () => {
   return (
@@ -27,12 +26,9 @@ const Metting = () => {
                   <Envelope className="text-[26px] text-clr_title" />
                 </span>
                 <span className="flex-1">
-                  <div className="flex items-center gap-3 mb-1">
-                    <span className="text-clr_pra md:text-lg text-base block">
-                      Email
-                    </span>
-                    <CopyButton text="postbox6710@gmail.com" label="Copy" />
-                  </div>
+                  <span className="text-clr_pra md:text-lg text-base mb-1 block">
+                    Email
+                  </span>
                   <Link
                     href={"mailto:postbox6710@gmail.com"}
                     className="text-white md:text-xl text-base font-medium hover:text-clr_base transition-colors break-all"
