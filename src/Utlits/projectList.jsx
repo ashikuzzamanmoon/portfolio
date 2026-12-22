@@ -1,5 +1,53 @@
 export const projectList = [
   {
+    id: 8,
+    image: "/img/project/school-management.png",
+    heading: "SCHOOL MANAGEMENT SYSTEM",
+    subHeading: "Full-Stack School Management Platform",
+    category: ["all", "fullstack", "frontend", "backend"],
+    liveSite: "https://school-management-system-dashboard-xi.vercel.app/",
+    clientRepo:
+      "https://github.com/ashikuzzamanmoon/school-management-system-dashboard",
+    serverRepo:
+      "https://github.com/ashikuzzamanmoon/school-management-system-backend",
+    clientName: "Personal Project",
+    projectDate: "December 2026",
+    description:
+      "A complete school management platform with separate Admin and Student dashboards. Admin manages students, classes, sections, subjects, routines, exams, results, fees, notices and leave approvals. Students see class routine, exam schedule, results with GPA, daily study guides, payments and leave requests. One-click demo login is available on the live site.",
+    detailsImages: [
+      "/img/portfolio/school-management-admin.png",
+      "/img/portfolio/school-management-student.png",
+    ],
+    detailsContent: {
+      objective:
+        "Build one system where a school can run its daily academic and administrative work, and students can see everything they need without asking the office.",
+      technologies: [
+        "React",
+        "TypeScript",
+        "Node.js",
+        "Express",
+        "MongoDB",
+        "Tailwind CSS",
+        "JWT Authentication",
+        "REST API",
+      ],
+      features: [
+        "Separate Admin and Student dashboards with role based access",
+        "Student, class, section and subject management",
+        "Class routine and exam schedule",
+        "Results with GPA calculation",
+        "Fee management with dues and payment history",
+        "Notices, leave requests and approvals",
+        "Daily study guide for students",
+        "One-click demo login for Admin and Student",
+      ],
+      challenges:
+        "Admin and students needed completely different screens and permissions inside one system, and school data like routines, exams and results is deeply connected. A small mistake in one place could break another screen.",
+      solution:
+        "I built role based access with JWT so each user only sees their own dashboard and data, and designed the database around classes and sections so routine, exams and results stay consistent everywhere.",
+    },
+  },
+  {
     id: 1,
     image: "/img/project/project1.png",
     heading: "Travel Buddy",
